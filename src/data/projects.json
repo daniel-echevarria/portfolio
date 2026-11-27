@@ -16,29 +16,6 @@
     }
   },
   {
-    "id": "slick",
-    "title": "Slick Messenger",
-    "subtitle": "Your modern team chat app, built with speed and collaboration in mind.",
-    "liveLink": "https://slick-messenger.netlify.app",
-    "githubLink": "https://github.com/daniel-echevarria/slick-messenger",
-    "clientLink": "slick-messenger",
-    "color": "purple",
-    "technologies": [
-      "react",
-      "rails",
-      "javascript",
-      "ruby",
-      "postgresql",
-      "css"
-    ],
-    "image": {
-      "src": "/slick-messenger.png",
-      "alt": "slick messenger app screen shot",
-      "width": 1300,
-      "height": 1600
-    }
-  },
-  {
     "id": "waldo",
     "title": "Where is Waldo",
     "subtitle": "Test your sharp eyes in this fast-paced photo tagging challenge.",
